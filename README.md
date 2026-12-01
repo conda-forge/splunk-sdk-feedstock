@@ -195,5 +195,6 @@ In order to produce a uniquely identifiable distribution:
 Feedstock Maintainers
 =====================
 
+* [@jsmolic](https://github.com/jsmolic/)
 * [@pb01ka](https://github.com/pb01ka/)
 
